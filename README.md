@@ -1,16 +1,75 @@
-# React + Vite
+# 🌸 Flor de Reina – E-Commerce Perfume Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<div align="center">
 
-Currently, two official plugins are available:
+### A Premium, High-Performance E-Commerce Showcase for Modern Fragrance Branding
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+A fully responsive, production-ready front-end digital storefront engineered with **React** and **Tailwind CSS**. Built around the luxurious "Flor de Reina" brand identity, utilizing a mobile-first philosophy to showcase elegant product displays and rich user interactions.
 
-## React Compiler
+[![Project Status](https://img.shields.io/badge/Project_Status-Completed-success.svg?style=flat-square)](https://github.com/Irchika774/flor-de-reina-website)
+[![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+[Explore Repository](https://github.com/Irchika774/flor-de-reina-website) · [Report Issue](https://github.com/Irchika774/flor-de-reina-website/issues) · [Request Feature](https://github.com/Irchika774/flor-de-reina-website/issues)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+</div>
+
+---
+
+## 📖 Overview
+
+**Flor de Reina** is a premium e-commerce web platform engineered using a component-driven architecture in **React**. The application serves as a modern blueprint for luxury brand presentation, balancing rich high-fidelity graphics with performance optimization.
+
+By combining utility-first styling patterns via **Tailwind CSS** with structured component states, this project demonstrates real-world execution of a clean, minimalist web application optimized for fast delivery and maximum user conversion.
+
+---
+
+## ✨ Key Features & Functionality
+
+- 🛍️ **Dynamic Product Showcase:** Interactive product grids and custom presentation layouts designed to show premium catalog items effectively.
+- 📂 **Context-Aware Category Filtering:** Granular layout structures allowing users to seamlessly browse through fragrance collections.
+- 📱 **Mobile-First Responsive Layout:** Fluid container architectures ensuring a zero-compromise UX across small mobile screens, tablets, and large desktop screens.
+- 🎨 **Consistent Premium Branding:** Implementation of strict design system variables, including tailored custom fonts, elegant layout spacing, and luxury palettes.
+- 📬 **Interactive Contact Forms:** Structured, accessible forms equipped with front-end state handling for clean communication collection.
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend Architecture
+* **Core Library:** React 18+
+* **Styling Engine:** Tailwind CSS (Utility-first configuration)
+* **Language:** JavaScript (ES6+ Asset Management)
+* **Icons:** React Icons / SVG Graphics
+
+### Tooling & Build Processes
+* **Version Control:** Git & GitHub
+* **Package Manager:** npm
+* **Environment Setup:** Node.js runtime
+
+---
+
+## 🏗 System Architecture
+
+```text
+               ┌────────────────────────┐
+               │    User Web Browser    │
+               └───────────┬────────────┘
+                           │ (Virtual DOM Engine)
+                           ▼
+               ┌────────────────────────┐
+               │  React Root Component  │
+               └───────────┬────────────┘
+                           │ (Dynamic State Flow)
+                           ▼
+       ┌───────────────────┴───────────────────┐
+       │                                       │
+       ▼                                       ▼
+┌──────────────┐                       ┌──────────────┐
+│  Product &   │                       │ Interactive  │
+│  Collection  │                       │ Contact &    │
+│  Components  │                       │ Form Modules │
+└──────────────┘                       └──────────────┘
